@@ -8,8 +8,8 @@ import {
   Zap,
 } from "lucide-react";
 
-import Wheel from "./components/Wheel";
-import ChallengeCard from "./components/ChallengeCard";
+import Wheel from "./components/Wheel-temp";
+import ChallengeCard from "./components/ChallengeCard-temp";
 
 import { categories } from "./data/categories";
 import { challenges } from "./data/challenges";
